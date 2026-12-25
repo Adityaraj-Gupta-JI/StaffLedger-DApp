@@ -10,6 +10,7 @@
 [![MetaMask](https://img.shields.io/badge/Wallet-MetaMask-F6851B)](https://metamask.io/)
 [![Academic](https://img.shields.io/badge/Project-Academic%20Lab-18574C)](https://github.com/Adityaraj-Gupta-JI/StaffLedger-DApp)
 [![Issues](https://img.shields.io/github/issues/Adityaraj-Gupta-JI/StaffLedger-DApp)](https://github.com/Adityaraj-Gupta-JI/StaffLedger-DApp/issues)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Cloudflare%20Pages-F38020?logo=cloudflare&logoColor=white)](https://staffledger.pages.dev/)
 
 </div>
 
@@ -309,6 +310,18 @@ Additional screenshots may be stored locally for the academic report. Avoid publ
 The frontend is static and can be hosted using GitHub Pages. Push the repository to GitHub, then open Settings → Pages → Build and deployment. Select Deploy from a branch, `main`, `/ (root)` and Save. If an existing Pages workflow is configured, use that workflow instead of creating a second deployment method. Check the Actions/Pages deployment result and open the published URL shown in Settings.
 
 The conventional project URL is https://adityaraj-gupta-ji.github.io/StaffLedger-DApp/ once Pages is enabled. Hosting the GUI does not deploy the Solidity contract. Each user must connect their own wallet and supply a contract address on the selected testnet. Keep the default address blank in `config.js` for repeatable fresh deployments.
+
+### Live deployment
+
+StaffLedger is hosted on Cloudflare Pages and is publicly accessible at:
+
+**[Launch StaffLedger](https://staffledger.pages.dev/)**
+
+The hosted application communicates with Ethereum through MetaMask and ethers.js. No local HTTP server, conventional backend or database is required.
+
+Users must connect a compatible wallet, select the appropriate test network and provide their deployed EmployeeManager contract address. Administrator-controlled operations require the account that deployed the contract.
+
+The application is intended exclusively for academic demonstrations using testnet assets.
 
 ## Dependencies and limitations
 
